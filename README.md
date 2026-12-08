@@ -22,7 +22,8 @@ skills/
 
 ## Skills 索引
 
-待添加。
+- [ascend-profiler-collect-adaption](skills/ascend-profiler-collect-adaption/SKILL.md) · vLLM Ascend 在线 TorchNPU 采集、窗口核验与 profiler 接入。
+- [ascend-schedule-analysis](skills/ascend-schedule-analysis/SKILL.md) · 对齐 Host 与 NPU 时间线，分析空泡、搬运和同步等待。
 
 ## 使用说明
 
