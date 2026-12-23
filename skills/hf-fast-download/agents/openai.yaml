@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hugging Face 快速下载"
+  short_description: "分开选择鉴权和权重传输线路，支持并发续传与完整性校验"
+  default_prompt: "用 $hf-fast-download 测试可用线路，将指定的 Hugging Face 模型下载到目标目录并校验完整性。"
